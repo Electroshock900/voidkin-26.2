@@ -1,0 +1,462 @@
+{
+  "itemGroup.voidkin": "Example Mod Tab",
+  "block.voidkin.example_block": "Example Block",
+  "item.voidkin.example_item": "Example Item",
+
+  "voidkin.configuration.title": "Voidkin Configs",
+  "voidkin.configuration.section.voidkin.common.toml": "Voidkin Configs",
+  "voidkin.configuration.section.voidkin.common.toml.title": "Voidkin Configs",
+  "voidkin.configuration.items": "Item List",
+  "voidkin.configuration.logDirtBlock": "Log Dirt Block",
+  "voidkin.configuration.magicNumberIntroduction": "Magic Number Text",
+  "voidkin.configuration.magicNumber": "Magic Number",
+
+
+  "block.voidkin.voidless_block":"Voidless Block",
+  "block.voidkin.darkness_block":"Darkness Block",
+  "block.voidkin.raw_darkness_block":"§l§5Impure §rDarkness Block",
+
+  "block.voidkin.dark_shard_ore":"Dark Shard Ore",
+  "block.voidkin.deepslate_dark_shard_ore":"Deepslate Dark Shard Ore",
+  "block.voidkin.nether_dark_shard_ore":"Nether Dark Shard Ore",
+
+  "block.voidkin.bchickenraw":"Raw Chicken Block",
+  "block.voidkin.bchickencooked":"Cooked Chicken Block",
+  "block.voidkin.bbeefraw":"Raw Beef Block",
+  "block.voidkin.bbeefcooked":"Cooked Beef Block",
+  "block.voidkin.bporkchopraw":"Raw Pork Block",
+  "block.voidkin.bporkchopcooked":"Cooked Pork Block",
+  "block.voidkin.bmuttonraw":"Raw Mutton Block",
+  "block.voidkin.bmuttoncooked":"Cooked Mutton Block",
+
+
+  "block.voidkin.blood_congealed": "Congealed Blood Block",
+  "block.voidkin.blood_coagulated": "Coagulated Blood Block",
+
+  "block.voidkin.dark_grass_block":"Dark Grass",
+  "block.voidkin.dark_dirt":"Dark Dirt",
+
+  "block.voidkin.dark_stone":"Dark Stone",
+  "block.voidkin.dark_stone_stairs":"Dark Stone Stairs",
+  "block.voidkin.dark_stone_slab":"Dark Stone Slab",
+  "block.voidkin.dark_stone_wall":"Dark Stone Wall",
+  "block.voidkin.dark_cobblestone":"Dark Cobblestone",
+  "block.voidkin.dark_cobblestone_stairs":"Dark Cobblestone Stairs",
+  "block.voidkin.dark_cobblestone_slab":"Dark Cobblestone Slab",
+  "block.voidkin.dark_cobblestone_wall":"Dark Cobblestone Wall",
+
+  "block.voidkin.black_sand": "Black Sand",
+  "block.voidkin.black_sandstone": "Black Sandstone",
+
+  "block.voidkin.dark_sapling": "Darkness Sapling",
+  "block.voidkin.dark_log": "Darkness Log",
+  "block.voidkin.stripped_dark_log": "Stripped Darkness Log",
+  "block.voidkin.dark_wood": "Darkness Wood",
+  "block.voidkin.stripped_dark_wood": "Stripped Darkness Wood",
+  "block.voidkin.dark_leaves": "Darkness Leaves",
+  "block.voidkin.dark_planks": "Dark Wood Planks",
+  "block.voidkin.dark_stairs": "Dark Wood Stairs",
+  "block.voidkin.dark_slab": "Dark Wood Slab",
+  "block.voidkin.dark_pressure_plate": "Dark Wood Pressure Plate",
+  "block.voidkin.dark_button": "Dark Wood Button",
+  "block.voidkin.dark_fence": "Dark Wood Fence",
+  "block.voidkin.dark_fence_gate": "Dark Wood Fence Gate",
+  "block.voidkin.dark_wall": "Dark Wood Wall",
+  "block.voidkin.dark_door": "Dark Wood Door",
+  "block.voidkin.dark_trapdoor": "Dark Wood Trapdoor",
+  "block.voidkin.dark_chest": "Dark Chest",
+  "block.voidkin.dark_sign": "Dark Sign",
+  "block.voidkin.dark_hanging_sign": "Dark Hanging Sign",
+
+
+  "block.voidkin.blood_stone":"Blood Stone",
+  "block.voidkin.blood_stone_stairs":"Blood Stone Stairs",
+  "block.voidkin.blood_stone_slab":"Blood Stone Slab",
+  "block.voidkin.blood_stone_wall":"Blood Stone Wall",
+  "block.voidkin.blood_cobblestone":"Blood Cobblestone",
+  "block.voidkin.blood_cobblestone_stairs":"Blood Cobblestone Stairs",
+  "block.voidkin.blood_cobblestone_slab":"Blood Cobblestone Slab",
+  "block.voidkin.blood_cobblestone_wall":"Blood Cobblestone Wall",
+
+  "block.voidkin.blood_sapling": "Blood Sapling",
+  "block.voidkin.blood_log": "Blood Log",
+  "block.voidkin.blood_wood": "Blood Wood",
+  "block.voidkin.stripped_blood_log": "Stripped Blood Log",
+  "block.voidkin.stripped_blood_wood": "Stripped Blood Wood",
+  "block.voidkin.blood_leaves": "Blood Leaves",
+  "block.voidkin.blood_planks": "Blood Wood Planks",
+  "block.voidkin.blood_stairs": "Blood Wood Stairs",
+  "block.voidkin.blood_slab": "Blood Wood Slab",
+  "block.voidkin.blood_pressure_plate": "Blood Wood Pressure Plate",
+  "block.voidkin.blood_button": "Blood Wood Button",
+  "block.voidkin.blood_fence": "Blood Wood Fence",
+  "block.voidkin.blood_fence_gate": "Blood Wood Fence Gate",
+  "block.voidkin.blood_wall": "Blood Wood Wall",
+  "block.voidkin.blood_door": "Blood Wood Door",
+  "block.voidkin.blood_trapdoor": "Blood Wood Trapdoor",
+  "block.voidkin.blood_chest": "Blood Chest",
+  "block.voidkin.blood_sign": "Blood Sign",
+  "block.voidkin.blood_hanging_sign": "Blood Hanging Sign",
+
+
+  "block.voidkin.void_stone": "Abyssal Stone",
+  "block.voidkin.void_stone_stairs": "Abyssal Stone Stairs",
+  "block.voidkin.void_stone_slab": "Abyssal Stone Slab",
+  "block.voidkin.void_stone_wall": "Abyssal Stone Wall",
+  "block.voidkin.void_cobblestone": "Abyssal Cobblestone",
+  "block.voidkin.void_cobblestone_stairs": "Abyssal Cobblestone Stairs",
+  "block.voidkin.void_cobblestone_slab": "Abyssal Cobblestone Slab",
+  "block.voidkin.void_cobblestone_wall": "Abyssal Cobblestone Wall",
+
+  "block.voidkin.void_sapling": "Abyssal Sapling",
+  "block.voidkin.void_log": "Abyssal Log",
+  "block.voidkin.void_wood": "Abyssal Wood",
+  "block.voidkin.stripped_void_log": "Stripped Abyssal Log",
+  "block.voidkin.stripped_void_wood": "Stripped Abyssal Wood",
+  "block.voidkin.void_leaves": "Abyssal Leaves",
+  "block.voidkin.void_planks": "Abyssal Wood Planks",
+  "block.voidkin.void_stairs": "Abyssal Wood Stairs",
+  "block.voidkin.void_slab": "Abyssal Wood Slab",
+  "block.voidkin.void_pressure_plate": "Abyssal Wood Pressure Plate",
+  "block.voidkin.void_button": "Abyssal Wood Button",
+  "block.voidkin.void_fence": "Abyssal Wood Fence",
+  "block.voidkin.void_fence_gate": "Abyssal Wood Fence Gate",
+  "block.voidkin.void_wall": "Abyssal Wood Wall",
+  "block.voidkin.void_door": "Abyssal Wood Door",
+  "block.voidkin.void_trapdoor": "Abyssal Wood Trapdoor",
+  "block.voidkin.void_chest": "Abyssal Chest",
+  "block.voidkin.void_sign": "Abyssal Sign",
+  "block.voidkin.void_hanging_sign": "Abyssal Hanging Sign",
+  "block.voidkin.void_lantern": "Abyssal Lantern",
+
+
+
+  "block.voidkin.verawood_sapling": "Verawood Sapling",
+  "block.voidkin.verawood_log": "Verawood Log",
+  "block.voidkin.verawood_wood": "Verawood Wood",
+  "block.voidkin.stripped_verawood_log": "Stripped Verawood Log",
+  "block.voidkin.stripped_verawood_wood": "Stripped Verawood Wood",
+  "block.voidkin.verawood_leaves": "Verawood Leaves",
+  "block.voidkin.verawood_planks": "Verawood Planks",
+  "block.voidkin.verawood_stairs": "Verawood Stairs",
+  "block.voidkin.verawood_slab": "Verawood Slab",
+  "block.voidkin.verawood_pressure_plate": "Verawood Pressure Plate",
+  "block.voidkin.verawood_button": "Verawood Button",
+  "block.voidkin.verawood_fence": "Verawood Fence",
+  "block.voidkin.verawood_fence_gate": "Verawood Fence Gate",
+  "block.voidkin.verawood_wall": "Verawood Wall",
+  "block.voidkin.verawood_door": "Verawood Door",
+  "block.voidkin.verawood_trapdoor": "Verawood Trapdoor",
+  "block.voidkin.verawood_chest": "Verawood Chest",
+  "block.voidkin.verawood_sign": "Verawood Sign",
+  "block.voidkin.verawood_hanging_sign": "Verawood Hanging Sign",
+
+
+  "block.voidkin.dark_cactus": "Dark Cactus",
+  "block.voidkin.blood_cactus": "Blood Cactus",
+  "block.voidkin.end_cactus": "Ender Cactus",
+  "block.voidkin.anti_cactus": "Anti Cactus",
+
+
+  "block.voidkin.bleeding_deity_block": "Bleeding Deity Block",
+
+  "block.voidkin.void_rose": "Void Rose",
+  "block.voidkin.catmint": "Catmint",
+  "block.voidkin.lotus": "Lotus Flower",
+
+  "block.voidkin.void_altar": "Abyssal Altar",
+  "block.voidkin.void_pedestal": "Abyssal Pedestal",
+
+  "block.voidkin.s": "§b§i§4 To be continued... S",
+  "block.voidkin.s2": "§b§i§4 To be §5continued... S2",
+  "block.voidkin.candy_cane_furnace": "Candy Cane Furnace",
+  "block.voidkin.sound_block": "Sound Block",
+
+  "block.voidkin.iron_chest": "Iron Chest",
+  "block.voidkin.trapped_iron_chest": " Trapped Iron Chest",
+  "block.voidkin.obsidian_chest": "Obsidian Chest",
+  "block.voidkin.trapped_obsidian_chest": "Trapped Obsidian Chest",
+  "item.voidkin.iron_to_obsidian_chest_upgrade": "Iron to Obsidian Chest Upgrade",
+
+
+  "block.voidkin.void_torch": "Void Torch",
+  "block.voidkin.d_torch": "D Torch",
+  "item.voidkin.smile":"§0§kXXX §r§0Smile!!! §kXXX",
+  "item.voidkin.cactus_bow": "Cactus Bow",
+  "item.voidkin.blood_cactus_bow": "Blood Cactus Bow",
+
+
+  "item.voidkin.cactus_spine":"Cactus Spine",
+  "item.voidkin.blood_spine":"Blood Cactus Spine",
+  "item.voidkin.anti_spine":"Anti Cactus Spine",
+
+
+  "item.voidkin.chakram": "§4Eternal Flames",
+  "item.voidkin.cactus_sword": "Cactus Sword",
+  "item.voidkin.cactus_blood_sword": "Blood Cactus Sword",
+  "item.voidkin.cactus_end_sword": "Ender Cactus Sword",
+  "item.voidkin.anti_cactus_sword": "Anti Cactus Sword",
+  "item.voidkin.scythe": "Scythe",
+  "item.voidkin.fire_charm": "§cFire Charm",
+  "item.voidkin.dark_shard": "Dark Shards",
+  "item.voidkin.raw_dark_shard": "§5Impure §rDark Shards",
+  "item.voidkin.aresbow": "§4Ares Bow",
+  "item.voidkin.ares_arrow": "§4Ares Arrow",
+  "item.voidkin.turtle_shield": "Turtle Shield",
+
+
+  "item.voidkin.cactus_egg": "Cactus Buddy Spawn Egg",
+  "item.voidkin.celestial_turtle_egg": "Celestial Turtle Spawn Egg",
+  "item.voidkin.cheese_horse_egg": "Cheese Horse Spawn Egg",
+  "item.voidkin.meat_donkey_egg": "Meat Donkey Spawn Egg",
+  "item.voidkin.hoagie_mule_egg": "Hoagie Mule Spawn Egg",
+  "item.voidkin.eyeball_monster_egg": "Eyeball Monster Spawn Egg",
+  "item.voidkin.skull_egg": "Skull Monster Spawn Egg",
+  "item.voidkin.mini_skull_egg": "Skull Monster Spawn Egg",
+  "item.voidkin.tiger_spawn_egg": "Tiger Spawn Egg",
+  "item.voidkin.lion_thing_egg": "Lion Thing Spawn Egg",
+  "item.voidkin.owl_egg": "Owl Spawn Egg",
+  "item.voidkin.horned_owl_egg": "Horned Owl Spawn Egg",
+  "item.voidkin.penguin_egg": "Penguin Spawn Egg",
+  "item.voidkin.manta_ray_egg": "Manta Ray Spawn Egg",
+  "item.voidkin.war_turtle_egg": "War Turtle Spawn Egg",
+  "item.voidkin.war_tortoise_egg": "War Tortoise Spawn Egg",
+  "item.voidkin.war_tortoise_hybrid_egg": "War Turtle Hybrid Spawn Egg",
+
+
+  "item.voidkin.blood_bucket": "Blood Bucket",
+  "item.voidkin.ender_blood_bucket": "Ender Blood Bucket",
+  "item.voidkin.deity_blood_bucket": "Deity Blood Bucket",
+  "item.voidkin.shimmer_bucket": "Shimmer Bucket",
+  "item.voidkin.void_lava_bucket": "Void Lava Bucket",
+  "item.voidkin.dark_essense_bucket": "Bucket of Dark Essense",
+  "item.voidkin.soap_water_bucket": "Soapy Water Bucket",
+
+
+  "item.voidkin.eternal_goblet": "Void Goblet",
+  "item.voidkin.eternal_goblet_blood": "Bloodied Void Goblet",
+  "item.voidkin.eternal_goblet_deity": "Deity Essence filled Void Goblet",
+  "item.voidkin.eternal_goblet_abyss": "Abysmal Void Goblet",
+  "item.voidkin.eternal_goblet_dragon_breath": "Dragon Breath Void Goblet",
+
+
+  "fluid_type.voidkin.blood_fluid": "Blood",
+  "fluid_type.voidkin.ender_fluid": "Ender Blood",
+  "fluid_type.voidkin.deity_blood_fluid": "Deity Blood",
+  "fluid_type.voidkin.dark_essence_fluid": "Dark Essence",
+  "fluid_type.voidkin.void_lava_fluid": "Void Lava",
+  "fluid_type.voidkin.shimmer_fluid": "Shimmer",
+
+
+  "item.voidkin.regrowth_axe": "Axe of Regrowth",
+  "item.voidkin.lightning_bolt": "Lightning Bolt",
+  "item.voidkin.wood_hammer": "Wood Hammer",
+  "item.voidkin.dark_hammer": "Void-touched Hammer",
+  "item.voidkin.big_shovel": "Big Shovel",
+  "item.voidkin.quiver": "Quiver",
+  "item.voidkin.big_quiver": "Big Quiver",
+  "item.voidkin.void_quiver": "Void Quiver",
+
+
+  "item.voidkin.dark_boat": "Dark Boat",
+  "item.voidkin.dark_chest_boat": "Dark Chest Boat",
+  "item.voidkin.blood_boat": "Blood Boat",
+  "item.voidkin.blood_chest_boat": "Blood Chest Boat",
+  "item.voidkin.void_boat": "Abyssal Boat",
+  "item.voidkin.void_chest_boat": "Abyssal Chest Boat",
+  "item.voidkin.verawood_boat": "Verawood Boat",
+  "item.voidkin.verawood_chest_boat": "Verawood Chest Boat",
+
+  "entity.voidkin.dark_boat": "Dark Boat",
+  "entity.voidkin.dark_chest_boat": "Dark Chest Boat",
+  "entity.voidkin.blood_boat": "Blood Boat",
+  "entity.voidkin.blood_chest_boat": "Blood Chest Boat",
+  "entity.voidkin.void_boat": "Abyssal Boat",
+  "entity.voidkin.void_chest_boat": "Abyssal Chest Boat",
+  "entity.voidkin.verawood_boat": "Verawood Boat",
+  "entity.voidkin.verawood_chest_boat": "Verawood Chest Boat",
+
+
+  "voidkin.container.obsidian_chest": "Obsidian Chest",
+  "voidkin.container.trapped_obsidian_chest": "Trapped Obsidian Chest",
+  "voidkin.container.iron_chest": "Iron Chest",
+  "voidkin.container.trapped_iron_chest": "Trapped Iron Chest",
+
+
+  "item.voidkin.beetlewings": "Beetle Wings",
+
+  "item.voidkin.amethyst_helmet": "Amethyst Helmet",
+  "item.voidkin.amethyst_chestplate": "Amethyst Chestplate",
+  "item.voidkin.amethyst_leggings": "Amethyst Leggings",
+  "item.voidkin.amethyst_boots": "Amethyst Boots",
+
+
+  "item.voidkin.abyss_helmet": "Abyss Helmet",
+  "item.voidkin.abyss_chestplate": "Abyss Chestplate",
+  "item.voidkin.abyss_leggings": "Abyss Leggings",
+  "item.voidkin.abyss_boots": "Abyss Boots",
+
+  "item.voidkin.cactus_helmet": "Cactus Helmet",
+  "item.voidkin.cactus_chestplate": "Cactus Chestplate",
+  "item.voidkin.cactus_leggings": "Cactus Leggings",
+  "item.voidkin.cactus_boots": "Cactus Boots",
+
+
+  "item.voidkin.blood_boots": "Blood Boots",
+
+  "item.voidkin.axel_ring": "Axel's Ring",
+  "item.voidkin.wbr": "Water Breathing Ring",
+
+  "entity.voidkin.cactus_buddy": "Cactus Buddy",
+  "entity.voidkin.celestial_turtle": "Celestial Turtle",
+
+  "entity.voidkin.cheese_horse": "Cheese Horse",
+  "entity.voidkin.meat_donkey" : "Meat Donkey",
+  "entity.voidkin.hoagie_mule": "Hoagie Mule",
+  "entity.voidkin.eyeball_monster": "Eyeball Monster",
+  "entity.voidkin.lion_thing": "Lion Thing",
+  "entity.voidkin.skull": "Skull",
+  "entity.voidkin.mini_skull": "Mini Skull",
+
+  "entity.voidkin.spine": "Spine",
+  "entity.voidkin.thrown_chakram": "Chakram",
+
+  "enchantment.voidkin.bridge": "Bridging",
+  "enchantment.voidkin.lightning_striker": "Lightning Striker",
+  "enchantment.voidkin.beheading": "Beheading",
+  "enchantment.voidkin.lava_walker":"Lava Walker",
+  "enchantment.voidkin.blood_walker":"Blood Walker",
+  "enchantment.voidkin.lunar_speed": "Lunar Speed",
+
+  "block.voidkin.pedestal": "Pedestal",
+  "block.voidkin.pedestal2": "Pedestal 2",
+
+  "block.voidkin.polisher": "Gem Polisher",
+  "block.voidkin.special_furnace": "Special Furnace",
+  "block.voidkin.crystallizer": "Crystallizer",
+
+
+  "item.voidkin.bar_brawl_music_disc": "Bar Brawl Music Disc",
+  "jukebox_song.voidkin.bar_brawl": "Bryan Tech - Bar Brawl (CC0)",
+  "sounds.voidkin.bar_brawl": "Playing Bar Brawl Music Disc",
+
+  "item.voidkin.gravity_music_disc": "Gravity Music Disc",
+  "jukebox_song.voidkin.gravity": "Lute & Adam - Gravity",
+  "sounds.voidkin.gravity": "Playing Gravity Music Disc",
+
+  "item.voidkin.daisies_music_disc": "Daisies Music Disc",
+  "jukebox_song.voidkin.daisies": "Black Gryphon & Baasik - Daisies",
+  "sounds.voidkin.daises": "Playing Daises Music Disc",
+
+  "item.voidkin.upside_down_music_disc": "Upside Down Music Disc",
+  "jukebox_song.voidkin.upside_down": "Black Gryphon & Baasik - Upside Down",
+  "sounds.voidkin.upside_down": "Playing Upside Down Music Disc",
+
+  "item.voidkin.alastor_mashup_music_disc": "Alastor Mashup Music Disc",
+  "jukebox_song.voidkin.alastor_mashup": "Black Gryphon & Baasik - Upside Down x Daises X Insane",
+  "sounds.voidkin.alastor_mashup": "Playing the Alastor Music Disc",
+
+  "item.voidkin.loser_baby_music_disc": "Loser Baby Music Disc",
+  "jukebox_song.voidkin.loser_baby": "Angel Dust & Husker - Loser Baby",
+  "sounds.voidkin.loser_baby": "Playing Loser Baby Music Disc",
+
+  "item.voidkin.losin_streak_music_disc": "Losin' Streak Music Disc",
+  "jukebox_song.voidkin.losin_streak": "Angel Dust - Losin' Streak",
+  "sounds.voidkin.losin_streak": "Playing Losin' Streak Music Disc",
+
+  "item.voidkin.husk_love_music_disc": "Love In A Bottle Music Disc",
+  "jukebox_song.voidkin.husk_love": "Husker - Love In A Bottle",
+  "sounds.voidkin.husk_love": "Playing Love In A Bottle Music Disc",
+
+  "item.voidkin.brighter_music_disc": "Brighter Music Disc",
+  "item.voidkin.brighter_music_disc.desc": "Vox - Brighter",
+  "sounds.voidkin.brighter": "Playing Brighter Music Disc",
+
+
+  "item.voidkin.tomahawk": "Tomahawk",
+
+
+  "effect.voidkin.spider": "Wall Cling",
+  "effect.voidkin.spider.description": "Causes you to stick to and climb walls",
+  "effect.voidkin.headless": "Voidheadedness",
+  "effect.voidkin.headless.description": "Causes you to explode above base level",
+  "effect.voidkin.stinky": "Stinky",
+  "effect.voidkin.stinky.description": "Causes entities around you to take damage",
+
+  "death.attack.stinky": "%s was stanked to death",
+  "death.attack.stinky.player": "%s was stanked to death trying to outrun %s",
+
+  "death.attack.voidkin.life_steals": "%s's life was stolen by %s",
+  "death.attack.voidkin.life_steals.player": "%s's life was stolen by %s",
+  "death.attack.voidkin.life_steals.item": "%s's life was stolen by %s with %s",
+
+  "death.attack.voidkin.chakrams": "%s was burned to ash by %s",
+  "death.attack.voidkin.chakrams.player": "%s was burned to ash by %s",
+  "death.attack.voidkin.chakrams.item": "%s was burned to ash by %s using %s",
+
+
+  "item.minecraft.potion.effect.spider_potion": "Wall Cling Potion",
+  "item.minecraft.splash_potion.effect.spider_potion": "Splash Wall Cling Potion",
+  "item.minecraft.lingering_potion.effect.spider_potion": "Lingering Wall Cling Potion",
+  "item.minecraft.tipped_arrow.effect.spider_potion": "Arrow of Wall Cling",
+
+  "item.minecraft.potion.effect.headless_potion": "Voidheaded Potion",
+  "item.minecraft.splash_potion.effect.headless_potion": "Splash Voidheaded Potion",
+  "item.minecraft.lingering_potion.effect.headless_potion": "Lingering Voidheaded Potion",
+  "item.minecraft.tipped_arrow.effect.headless_potion": "Arrow of the Void Head",
+
+  "item.minecraft.potion.effect.headless_potion2": "Voidheaded II Potion",
+  "item.minecraft.splash_potion.effect.headless_potion2": "Voidheaded II Potion",
+  "item.minecraft.lingering_potion.effect.headless_potion2": "Voidheaded II Potion",
+  "item.minecraft.tipped_arrow.effect.headless_potion2": "Ascended Arrow of the Void Head",
+
+
+  "item.minecraft.potion.effect.dder_potion": "Spider Potion",
+  "item.minecraft.splash_potion.effect.sder_potion": "Splash Spider Potion",
+  "item.minecraft.lingering_potion.effect.sder_potion": "Lingering Spider Potion",
+
+  "container.voidkin.dark_chest": "Dark Chest",
+  "container.voidkin.blood_chest": "Blood Chest",
+
+  "creativetab.voidless_tab":"§lVoidkin Tab",
+  "creativetab.abyss_tab":"§4Abyss Tab",
+  "creativetab.voidless_nature_tab":"§lVoidkin of Nature",
+  "creativetab.psycho_tab":"§l§mPSYCHO Tab",
+
+  "name.voidkin.crystallizer": "Crystallizer",
+
+  "curios.identifier.quiver": "Quiver",
+  "curios.identifier.big_quiver": "Big Quiver",
+  "curios.identifier.void_quiver": "Void Quiver",
+
+  "curios.identifier.backpack": "Backpack",
+  "curios.identifier.big_backpack": "Big Backpack",
+  "item.voidkin.backpack": "Backpack",
+  "item.voidkin.big_backpack": "Big Backpack",
+
+
+  "tooltip.voidkin.chainsaw.tooltip.shift": "Press §eShift§r for more Information!",
+  "tooltip.voidkin.chainsaw.tooltip.1": "This chainsaw is awesome and will cut down trees!",
+  "tooltip.voidkin.chainsaw.tooltip.2": "§oChainsaw go vroom!§r",
+
+  "key.category.voidkin.voidkin": "Voidkin Mod",
+  "key.voidkin.quiver_open": "Open Quiver",
+
+  "advancements.voidkin.root.title": "A Dark Descent",
+  "advancements.voidkin.root.description": "Get some §5Dark Shards",
+
+  "advancements.voidkin.plant_custom.title": "Feed the Darkness",
+  "advancements.voidkin.plant_custom.description": "Plant some §5Dark Seeds",
+
+  "gamerule.playersVoidPortalCreativeDelay": "Player's Void portal delay in creative mode",
+  "gamerule.playersVoidPortalDefaultDelay": "Player's Void portal delay in non-creative mode",
+  "gamerule.playersXionPortalCreativeDelay": "Player's Xion portal delay in creative mode",
+  "gamerule.playersXionPortalDefaultDelay": "Player's Xion portal delay in non-creative mode",
+
+  "gamerule.bloodFluidSourceConversion": "Blood converts to source",
+  "gamerule.deityBloodFluidSourceConversion": "Deity blood converts to source",
+  "gamerule.enderBloodFluidSourceConversion": "Ender Blood converts to source",
+  "gamerule.darkEssenceFluidSourceConversion": "Dark essence converts to source",
+  "gamerule.voidLavaSourceConversion": "Void lava converts to source",
+  "gamerule.shimmerFluidSourceConversion": "Shimmer converts to source"
+}

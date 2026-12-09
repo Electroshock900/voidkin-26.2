@@ -1,0 +1,19 @@
+package net.voidkin.voidkin.entity.client.renderstate;
+
+import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
+import net.minecraft.world.entity.AnimationState;
+import net.minecraft.world.item.ItemStack;
+
+public class WarTurtleRenderState extends LivingEntityRenderState {
+    public final AnimationState idleAnimationState = new AnimationState();
+    public final AnimationState hidingAnimationState = new AnimationState();
+    public final AnimationState emergeAnimationState = new AnimationState();
+    public final AnimationState sittingAnimationState = new AnimationState();
+
+    public boolean hasTier1Chest = false;
+    public boolean hasTier2Chest = false;
+    public boolean hasTier3Chest = false;
+
+    public ItemStack bodyArmorItem = ItemStack.EMPTY;
+
+}
