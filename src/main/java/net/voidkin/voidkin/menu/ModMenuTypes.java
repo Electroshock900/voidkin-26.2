@@ -23,10 +23,7 @@ public class ModMenuTypes {
             registerMenuType("crystallizer_menu", CrystallizerMenu::new);
 
 
-/*    public static final DeferredHolder<MenuType<?>, MenuType<VoidAltarMenu>> VOID_ALTAR_MENU =
-            registerMenuType("void_altar_menu", VoidAltarMenu::new);
-    public static final DeferredHolder<MenuType<?>, MenuType<VoidPedestalMenu>> VOID_PEDESTAL_MENU =
-            registerMenuType("void_pedestal_menu", VoidPedestalMenu::new);*/
+
 
     public static final DeferredHolder<MenuType<?>, MenuType<PedestalMenu>> VOID_ALTAR_MENU =
             registerMenuType("pedestal_menu", PedestalMenu::new);

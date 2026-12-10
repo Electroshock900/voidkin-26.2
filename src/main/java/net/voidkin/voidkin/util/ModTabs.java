@@ -129,7 +129,7 @@ public class ModTabs {
                         //pOutput.accept(ModBlocks.POLISHER.get());
                         //pOutput.accept(ModBlocks.VOID_ALTAR.get());
                         //pOutput.accept(ModBlocks.VOID_PEDESTAL.get());
-                        pOutput.accept(ModBlocks.VOID_ALTAR.get());
+                        //pOutput.accept(ModBlocks.VOID_ALTAR.get());
 
                         //pOutput.accept(ModBlocks.AB.get());
 
@@ -323,7 +323,7 @@ public class ModTabs {
                         //pOutput.accept(ModItems.VOID_TORCH.get());
                         //pOutput.accept(ModItems.D_TORCH.get());
                         pOutput.accept(ModBlocks.CRYSTALLIZER.get());
-                        pOutput.accept(ModBlocks.VOID_ALTAR.get());
+                        //pOutput.accept(ModBlocks.VOID_ALTAR.get());
 
                         //pOutput.accept(ModBlocks.VOID_ALTAR.get());
                         //pOutput.accept(ModBlocks.VOID_PEDESTAL.get());

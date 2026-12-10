@@ -449,8 +449,8 @@ public class ModBlocks {
 
 
 
-    public static final DeferredBlock<Block> VOID_ALTAR = registerBlock("pedestal",
-            properties -> new PedestalBlock(properties));
+    public static final DeferredBlock<Block> VOID_ALTAR = registerBlock("void_altar",
+            properties -> new PedestalBlock(properties.strength(2f).noOcclusion()));
 
 
     public static ResourceKey<Block> getRK(Block block) {

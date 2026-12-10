@@ -24,7 +24,7 @@ import net.voidkin.voidkin.block.entity.PedestalBlockEntity;
 import org.jspecify.annotations.Nullable;
 
 public class PedestalBlock extends BaseEntityBlock {
-    public static final VoxelShape SHAPE = Block.box(2, 0, 2, 14, 13, 14);
+    public static final VoxelShape SHAPE = PedestalBlock.box(2, 0, 2, 14, 13, 14);
     public static final MapCodec<PedestalBlock> CODEC = simpleCodec(PedestalBlock::new);
 
 

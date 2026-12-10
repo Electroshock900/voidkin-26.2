@@ -145,9 +145,9 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createCropBlock(ModBlocks.DARK_PLANT.get(), DarkPlantCrop.AGE, 0, 1, 2, 3, 4, 5);
         blockModels.createCropBlock(ModBlocks.STRAWBERRY_BUSH.get(), StrawberryBushBlock.AGE, 0, 1, 2, 3);
 
-        blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.VOID_ALTAR.get(),
+        /*blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.VOID_ALTAR.get(),
                 BlockModelGenerators.plainVariant(Identifier.fromNamespaceAndPath(Voidkin.MODID, "block/pedestal"))));
-
+*/
 
 
     }

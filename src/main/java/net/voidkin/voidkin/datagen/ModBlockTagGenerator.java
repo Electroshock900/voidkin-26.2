@@ -1,15 +1,15 @@
 package net.voidkin.voidkin.datagen;
 
-import net.minecraft.references.BlockIds;
-import net.minecraft.references.BlockItemIds;
-import net.minecraft.tags.BlockItemTags;
-import net.minecraft.world.level.block.Blocks;
-import net.neoforged.neoforge.common.data.BlockTagsProvider;
+
 import net.voidkin.voidkin.Voidkin;
 import net.voidkin.voidkin.block.ModBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.neoforged.neoforge.common.data.BlockTagsProvider;
+import net.minecraft.references.BlockIds;
+import net.minecraft.references.BlockItemIds;
+import net.minecraft.tags.BlockItemTags;
 
 import net.voidkin.voidkin.util.ModTags;
 import org.jetbrains.annotations.Nullable;
@@ -24,7 +24,7 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider pProvider) {
 
-        this.tag(BlockTags.MINEABLE_WITH_PICKAXE)
+        tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(
                         ModBlocks.getRK(ModBlocks.DARK_SHARD_ORE.get()),
                         ModBlocks.getRK(ModBlocks.DEEPSLATE_DARK_SHARD_ORE.get()),
