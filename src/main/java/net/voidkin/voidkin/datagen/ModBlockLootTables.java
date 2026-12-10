@@ -266,7 +266,7 @@ public class ModBlockLootTables extends BlockLootSubProvider {
 
         //dropSelf(ModBlocks.VOID_ALTAR.get());
         //dropSelf(ModBlocks.VOID_PEDESTAL.get());
-        //dropSelf(ModBlocks.VOID_ALTAR.get());
+        dropSelf(ModBlocks.VOID_ALTAR.get());
         //dropSelf(ModBlocks.AB.get());
         /*dropSelf(ModBlocks.VOID_TORCH.get());
         add(ModBlocks.VOID_WALL_TORCH.get(), block-> createSingleItemTable(ModBlocks.VOID_TORCH.get()));

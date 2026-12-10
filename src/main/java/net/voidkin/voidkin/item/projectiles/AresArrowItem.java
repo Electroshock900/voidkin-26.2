@@ -17,7 +17,7 @@ import javax.annotation.Nullable;
 
 public class AresArrowItem extends Item implements ProjectileItem {
     public AresArrowItem(Properties properties) {
-        super(new Properties().stacksTo(64));
+        super(new Properties());
     }
 
 

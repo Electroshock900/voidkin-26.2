@@ -23,7 +23,6 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider pProvider) {
-
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(
                         ModBlocks.getRK(ModBlocks.DARK_SHARD_ORE.get()),

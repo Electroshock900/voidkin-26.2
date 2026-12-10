@@ -97,13 +97,14 @@ public class Voidkin {
         // Register the Deferred Register to the mod event bus so tabs get registered
         CREATIVE_MODE_TABS.register(modEventBus);
 
-        ModBlocks.register(modEventBus);
+        ModTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         ModBlockEntities.register(modEventBus);
         ModEntities.register(modEventBus);
 
-        ModTabs.register(modEventBus);
         ModParticles.register(modEventBus);
 
         ModMenuTypes.register(modEventBus);

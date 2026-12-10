@@ -22,13 +22,13 @@ import net.voidkin.voidkin.block.ModBlockEntities;
 import javax.annotation.Nullable;
 
 public class PedestalBlockEntity extends BlockEntity {
-    public final ItemStacksResourceHandler inventory = new ItemStacksResourceHandler(1){
+    public final ItemStacksResourceHandler inventory = new ItemStacksResourceHandler(1) {
         @Override
         protected void onContentsChanged(int index, ItemStack previousContents) {
             super.onContentsChanged(index, previousContents);
             PedestalBlockEntity.this.setChanged();
-            if(!level.isClientSide()){
-                level.sendBlockUpdated(getBlockPos(),getBlockState(),getBlockState(),3);
+            if(!level.isClientSide()) {
+                level.sendBlockUpdated(getBlockPos(), getBlockState(), getBlockState(), 3);
             }
         }
 
@@ -37,13 +37,15 @@ public class PedestalBlockEntity extends BlockEntity {
             return 1;
         }
     };
+
     public PedestalBlockEntity(BlockPos worldPosition, BlockState blockState) {
         super(ModBlockEntities.VOID_ALTAR_BE.get(), worldPosition, blockState);
     }
 
-    public void clearContents(){
+    public void clearContents() {
         inventory.set(0, ItemResource.EMPTY, 0);
     }
+
     public void drops() {
         SimpleContainer inv = new SimpleContainer(inventory.size());
         for(int i = 0; i < inventory.size(); i++) {
