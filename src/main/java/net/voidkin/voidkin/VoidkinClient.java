@@ -152,7 +152,7 @@ public class VoidkinClient {
     public static void registerBER(EntityRenderersEvent.RegisterRenderers event) {
         //event.registerBlockEntityRenderer(ModBlockEntities.POLISHER_BLOCK_ENTITY.get(), PolisherBlockEntityRenderer::new);
         //event.registerBlockEntityRenderer(ModBlockEntities.SPECIAL_FURNACE_BLOCK_ENTITY.get(), SpecialFurnaceBlockEntityRenderer::new);
-        //event.registerBlockEntityRenderer(ModBlockEntities.CRYSTALLIZER.get(), CrystallizerBlockEntityRen);
+        //event.registerBlockEntityRenderer(ModBlockEntities.CRYSTALLIZER.get(), CrystallizerB);
         //event.registerBlockEntityRenderer(ModBlockEntities.DOM_BE.get(), DomBER::new);
         event.registerBlockEntityRenderer(ModBlockEntities.VOID_ALTAR_BE.get(), PedestalBlockEntityRenderer::new);
         //event.registerBlockEntityRenderer(ModBlockEntities.PEDESTAL_2.get(), Pedestal2BlockEntityRenderer::new);

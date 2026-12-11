@@ -25,27 +25,19 @@ public class DataGenerators {
         event.createDatapackRegistryObjects(ModDatapackProvider.RELOADABLE_BUILDER);*/
         generator.addProvider(true, ModLootTableProvider.create(packOutput, lookupProvider));
         generator.addProvider(true, new ModModelProvider(packOutput));
-
         generator.addProvider(true, new ModBlockTagGenerator(packOutput, lookupProvider));
-
         //generator.addProvider(true, new ModItemTagGenerator(packOutput, lookupProvider, blockTagsProvider.contentsGetter()));
-
-
-
         generator.addProvider(true, new ModFluidTagGenerator(packOutput,lookupProvider));
         //generator.addProvider(true, new ModGlobalLootModifiersProvider(packOutput));
         //generator.addProvider(true, new ModPoiTypeTagsProvider(packOutput, lookupProvider, existingFileHelper));
-
         generator.addProvider(true, new ModWorldGenProvider(packOutput, lookupProvider));
-
         generator.addProvider(true, new ModEquipmentAssetProvider(packOutput));
-
         generator.addProvider(true, new ModSoundsProvider(packOutput));
         generator.addProvider(true, new ModAdvancements(packOutput, lookupProvider));
         generator.addProvider(true, new ModVillagerTradeTags(packOutput, lookupProvider));
 
 
-        generator.addProvider(true, new ModDatapackProvider(packOutput,lookupProvider));
+        //generator.addProvider(true, new ModDatapackProvider(packOutput,lookupProvider));
         /*generator.addProvider(true, new PackMetadataGenerator(packOutput).add(PackMetadataSection.TYPE, new PackMetadataSection(
                 Component.literal("Resources for Iron Chests"),
                 DetectedVersion.BUILT_IN.getPackVersion(PackType.SERVER_DATA),

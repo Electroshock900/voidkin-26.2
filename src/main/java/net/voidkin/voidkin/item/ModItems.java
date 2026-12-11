@@ -68,7 +68,7 @@ public class ModItems {
     public static final DeferredItem<Item> SCYTHE = ITEMS.registerItem("scythe", properties -> new Item(properties.sword(ModToolTiers.DARKNESS,7.0f,-5f).stacksTo(1)));
 
     public static final DeferredItem<Item> ARESBOW = ITEMS.registerItem("aresbow", properties -> new AresBowItem(properties.fireResistant().stacksTo(1)));
-    public static final DeferredItem<Item> ARESARROW = ITEMS.registerItem("ares_arrow", properties -> new AresArrowItem(properties.fireResistant().stacksTo(64)));
+    public static final DeferredItem<Item> ARESARROW = ITEMS.registerItem("ares_arrow", properties -> new AresArrowItem(properties.fireResistant()));
 
     public static final DeferredItem<Item> REGROWTHAXE = ITEMS.registerItem("regrowth_axe", properties -> new AxeOfRegrowthItem(properties.axe(ToolMaterial.IRON,1.5f,-3.2f).stacksTo(1)));
     //public static final DeferredItem<Item> TOMAHAWK = ITEMS.registerItem("tomahawk", properties -> new TomahawkItem(properties.stacksTo(16)));
@@ -104,13 +104,13 @@ public class ModItems {
             properties -> new BlockItem(ModBlocks.DARK_PLANT.get(), properties));
 
     public static final DeferredItem<Item> DARK_STAR_FRUIT = ITEMS.registerItem("dark_star_fruit",
-            properties -> new Item(properties.food(ModFoods.DARK_STAR_FRUIT,ModFoods.DARK_STAR_FRUIT_CONSUMABLE)));
+            properties -> new Item(properties.food(ModFoods.DARK_STAR_FRUIT,ModFoods.DARK_STAR_FRUIT_CONSUMABLE).useItemDescriptionPrefix()));
 
     public static final DeferredItem<Item> STRAWBERRY_SEEDS = ITEMS.registerItem("strawberry_seeds",
-            properties -> new BlockItem(ModBlocks.STRAWBERRY_BUSH.get(), properties));
+            properties -> new BlockItem(ModBlocks.STRAWBERRY_BUSH.get(), properties.useItemDescriptionPrefix()));
 
     public static final DeferredItem<Item> STRAWBERRY = ITEMS.registerItem("strawberry",
-            properties -> new Item(properties.food(ModFoods.STRAWBERRY)));
+            properties -> new Item(properties.food(ModFoods.STRAWBERRY).useItemDescriptionPrefix()));
 
 
     public static final DeferredItem<Item> BOLT = ITEMS.registerItem("lightning_bolt",

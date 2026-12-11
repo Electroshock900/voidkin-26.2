@@ -16,8 +16,8 @@ import net.voidkin.voidkin.entity.projectiles.AresArrow;
 import javax.annotation.Nullable;
 
 public class AresArrowItem extends Item implements ProjectileItem {
-    public AresArrowItem(Properties properties) {
-        super(new Properties());
+    public AresArrowItem(Item.Properties properties) {
+        super(properties);
     }
 
 
@@ -32,4 +32,7 @@ public class AresArrowItem extends Item implements ProjectileItem {
         return jeweledarrow;
     }
 
+    public boolean isInfinite(ItemStack ammo, ItemStack bow, LivingEntity livingEntity) {
+        return true;
+    }
 }

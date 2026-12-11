@@ -50,7 +50,7 @@ public class ModModelProvider extends ModelProvider {
 
 
         itemModels.generateFlatItem(ModBlocks.VOID_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.DARK_SEEDS.get(), ModelTemplates.FLAT_ITEM);
+        //itemModels.generateFlatItem(ModItems.DARK_SEEDS.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.DARK_STAR_FRUIT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.DARK_SHARD_AND_STEEL.get(), ModelTemplates.FLAT_ITEM);
 
@@ -89,15 +89,26 @@ public class ModModelProvider extends ModelProvider {
 
         //blockModels.createTrivialCube(ModBlocks.SBLOCK.get());
 
+        blockModels.createPlantWithDefaultItem(ModBlocks.DARK_SAPLING.get(), ModBlocks.POTTED_DARK_SAPLING.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.woodProvider(ModBlocks.DARK_LOG.get()).logWithHorizontal(ModBlocks.DARK_LOG.get()).wood(ModBlocks.DARK_WOOD.get());
+        blockModels.woodProvider(ModBlocks.STRIPPED_DARK_LOG.get()).logWithHorizontal(ModBlocks.STRIPPED_DARK_LOG.get()).wood(ModBlocks.STRIPPED_DARK_WOOD.get());
+        blockModels.createTintedLeaves(ModBlocks.DARK_LEAVES.get(), TexturedModel.LEAVES, -12012265);
+
+        blockModels.createPlantWithDefaultItem(ModBlocks.BLOOD_SAPLING.get(), ModBlocks.POTTED_BLOOD_SAPLING.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.woodProvider(ModBlocks.BLOOD_LOG.get()).logWithHorizontal(ModBlocks.BLOOD_LOG.get()).wood(ModBlocks.BLOOD_WOOD.get());
+        blockModels.woodProvider(ModBlocks.STRIPPED_BLOOD_LOG.get()).logWithHorizontal(ModBlocks.STRIPPED_BLOOD_LOG.get()).wood(ModBlocks.STRIPPED_BLOOD_WOOD.get());
+        blockModels.createTintedLeaves(ModBlocks.BLOOD_LEAVES.get(), TexturedModel.LEAVES, -12012265);
+
+        blockModels.createPlantWithDefaultItem(ModBlocks.VOID_SAPLING.get(), ModBlocks.POTTED_VOID_SAPLING.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.woodProvider(ModBlocks.VOID_LOG.get()).logWithHorizontal(ModBlocks.VOID_LOG.get()).wood(ModBlocks.VOID_WOOD.get());
+        blockModels.woodProvider(ModBlocks.STRIPPED_VOID_LOG.get()).logWithHorizontal(ModBlocks.STRIPPED_VOID_LOG.get()).wood(ModBlocks.STRIPPED_VOID_WOOD.get());
+        blockModels.createTintedLeaves(ModBlocks.VOID_LEAVES.get(), TexturedModel.LEAVES, -12012265);
+
         blockModels.createPlantWithDefaultItem(ModBlocks.VERAWOOD_SAPLING.get(), ModBlocks.POTTED_VERAWOOD_SAPLING.get(), BlockModelGenerators.PlantType.NOT_TINTED);
         blockModels.woodProvider(ModBlocks.VERAWOOD_LOG.get()).logWithHorizontal(ModBlocks.VERAWOOD_LOG.get()).wood(ModBlocks.VERAWOOD_WOOD.get());
         blockModels.woodProvider(ModBlocks.STRIPPED_VERAWOOD_LOG.get()).logWithHorizontal(ModBlocks.STRIPPED_VERAWOOD_LOG.get()).wood(ModBlocks.STRIPPED_VERAWOOD_WOOD.get());
         blockModels.createTintedLeaves(ModBlocks.VERAWOOD_LEAVES.get(), TexturedModel.LEAVES, -12012265);
 
-       /* signBlock((StandingSignBlock) ModBlocks.VERAWOOD_SIGN.get(), (WallSignBlock) ModBlocks.VERAWOOD_WALL_SIGN.get(),
-                blockTexture(ModBlocks.VERAWOOD_PLANKS.get()));
-        hangingSignBlock((CeilingHangingSignBlock) ModBlocks.VERAWOOD_HANGING_SIGN.get(), (WallHangingSignBlock) ModBlocks.VERAWOOD_WALL_HANGING_SIGN.get(), blockTexture(ModBlocks.VERAWOOD_PLANKS.get()));
-        */
 
         blockModels.family(ModBlocks.DARK_PLANKS.get())
                 .stairs(ModBlocks.DARK_STAIRS.get())
@@ -141,7 +152,26 @@ public class ModModelProvider extends ModelProvider {
                 .trapdoor(ModBlocks.VERAWOOD_TRAPDOOR.get());
 
 
+
+        blockModels.createTrivialCube(ModBlocks.DARK_SHARD_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.DEEPSLATE_DARK_SHARD_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.NETHER_DARK_SHARD_ORE.get());
         blockModels.createTrivialCube(ModBlocks.END_DARK_SHARD_ORE.get());
+
+        blockModels.createTrivialCube(ModBlocks.DARKNESS_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.RAW_DARKNESS_BLOCK.get());
+
+        blockModels.createTrivialCube(ModBlocks.BBR.get());
+        blockModels.createTrivialCube(ModBlocks.BBC.get());
+        blockModels.createTrivialCube(ModBlocks.BCR.get());
+        blockModels.createTrivialCube(ModBlocks.BCC.get());
+        blockModels.createTrivialCube(ModBlocks.BMR.get());
+        blockModels.createTrivialCube(ModBlocks.BMC.get());
+        blockModels.createTrivialCube(ModBlocks.BPR.get());
+        blockModels.createTrivialCube(ModBlocks.BPC.get());
+
+
+
         blockModels.createCropBlock(ModBlocks.DARK_PLANT.get(), DarkPlantCrop.AGE, 0, 1, 2, 3, 4, 5);
         blockModels.createCropBlock(ModBlocks.STRAWBERRY_BUSH.get(), StrawberryBushBlock.AGE, 0, 1, 2, 3);
 
@@ -149,6 +179,21 @@ public class ModModelProvider extends ModelProvider {
                 BlockModelGenerators.plainVariant(Identifier.fromNamespaceAndPath(Voidkin.MODID, "block/pedestal"))));
 
 
+        blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.ETHEREAL_FIRE.get(),
+                BlockModelGenerators.plainVariant(Identifier.fromNamespaceAndPath(Voidkin.MODID, "block/etheral_fire"))));
+        blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.CHAOTIC_FIRE.get(),
+                BlockModelGenerators.plainVariant(Identifier.fromNamespaceAndPath(Voidkin.MODID, "block/chaotic_fire"))));
+        blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.DARK_FIRE.get(),
+                BlockModelGenerators.plainVariant(Identifier.fromNamespaceAndPath(Voidkin.MODID, "block/dark_fire"))));
+
+        blockModels.createPlantWithDefaultItem(ModBlocks.VOID_ROSE.get(), ModBlocks.POTTED_VOID_ROSE.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.createPlantWithDefaultItem(ModBlocks.CATMINT.get(), ModBlocks.POTTED_CATMINT.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.createPlantWithDefaultItem(ModBlocks.LOTUS.get(), ModBlocks.POTTED_LOTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+
+        blockModels.createPlantWithDefaultItem(ModBlocks.ANTI_CACTUS.get(), ModBlocks.POTTED_ANTI_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.createPlantWithDefaultItem(ModBlocks.DARK_CACTUS.get(), ModBlocks.POTTED_DARK_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.createPlantWithDefaultItem(ModBlocks.END_CACTUS.get(), ModBlocks.POTTED_END_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.createPlantWithDefaultItem(ModBlocks.BLOOD_CACTUS.get(), ModBlocks.POTTED_BLOOD_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
 
     }
 

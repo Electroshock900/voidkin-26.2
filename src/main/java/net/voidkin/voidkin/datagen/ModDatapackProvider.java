@@ -20,9 +20,9 @@ public class ModDatapackProvider extends DatapackBuiltinEntriesProvider {
             .add(Registries.DAMAGE_TYPE, ModDamageTypes::bootstrap)
             .add(Registries.ENCHANTMENT, ModEnchantments::bootstrap)
             .add(Registries.JUKEBOX_SONG, ModJukeboxSongs::bootstrap)
-            .add(Registries.VILLAGER_TRADE, ModVillagerTrades::bootstrap)
-            .add(Registries.DIMENSION_TYPE, ModDimensions::bootstrapType)
-            .add(Registries.LEVEL_STEM, ModDimensions::bootstrapStem);
+            .add(Registries.VILLAGER_TRADE, ModVillagerTrades::bootstrap);
+            //.add(Registries.DIMENSION_TYPE, ModDimensions::bootstrapType)
+            //.add(Registries.LEVEL_STEM, ModDimensions::bootstrapStem);
 
 
     /*public ModDatapackProvider(PackOutput output, CompletableFuture<RegistrySetBuilder.PatchedRegistries> registries, Set<String> modIds) {

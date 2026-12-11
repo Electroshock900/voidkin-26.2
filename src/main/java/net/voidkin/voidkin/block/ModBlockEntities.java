@@ -13,9 +13,6 @@ public class ModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
             DeferredRegister.create(BuiltInRegistries.BLOCK_ENTITY_TYPE, Voidkin.MOD_ID);
 
-    public static final Supplier<BlockEntityType<PedestalBlockEntity>> VOID_ALTAR_BE =
-            BLOCK_ENTITIES.register("void_altar_be", () -> new BlockEntityType<>(
-                    PedestalBlockEntity::new, ModBlocks.VOID_ALTAR.get()));
 
 
     public static final Supplier<BlockEntityType<CrystallizerBlockEntity>> CRYSTALLIZER =
@@ -41,6 +38,11 @@ public class ModBlockEntities {
                             ModBlocks.VOID_HANGING_SIGN.get(), ModBlocks.VOID_WALL_HANGING_SIGN.get(),
                             ModBlocks.VERAWOOD_HANGING_SIGN.get(), ModBlocks.VERAWOOD_WALL_HANGING_SIGN.get()
                     ));
+
+
+    public static final Supplier<BlockEntityType<PedestalBlockEntity>> VOID_ALTAR_BE =
+            BLOCK_ENTITIES.register("void_altar_be", () -> new BlockEntityType<>(
+                    PedestalBlockEntity::new, ModBlocks.VOID_ALTAR.get()));
 
     public static void register(IEventBus eventBus){
         BLOCK_ENTITIES.register(eventBus);
