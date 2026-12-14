@@ -274,8 +274,7 @@ public class ModBlocks {
             properties -> new LiquidBlock(ModFluids.SOURCE_VOID_LAVA.get(), properties.noLootTable().liquid()));
     public static final DeferredBlock<LiquidBlock> SHIMMER_BLOCK = registerBlock("shimmer_block",
             properties -> new ShimmerFluidBlock(ModFluids.SOURCE_SHIMMER.get(), properties.noLootTable().liquid()));
-    /*public static final DeferredBlock<LiquidBlock> ESSENCE_BLOCK = registerBlock("dark_essence_block",
-            properties -> new LiquidBlock(ModFluids.SOURCE_ESSENCE, properties.noLootTable()));*/
+
 
 
     public static final DeferredBlock<Block> VOID_LANTERN = registerBlock("void_lantern",

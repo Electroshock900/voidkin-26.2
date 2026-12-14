@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "voidkin:block/void_planks",
-    "side": "voidkin:block/void_planks",
-    "top": "voidkin:block/void_planks"
-  }
-}

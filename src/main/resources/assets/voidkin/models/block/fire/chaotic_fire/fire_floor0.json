@@ -1,7 +1,0 @@
-{
-  "render_type": "minecraft:cutout",
-  "parent": "minecraft:block/template_fire_floor",
-  "textures": {
-    "fire": "voidkin:block/chaotic_fire_0"
-  }
-}

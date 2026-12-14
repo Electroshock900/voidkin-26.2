@@ -3,11 +3,15 @@ package net.voidkin.voidkin.datagen;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
+import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.model.ModelTemplates;
 import net.minecraft.client.data.models.model.TexturedModel;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.equipment.ArmorMaterials;
 import net.minecraft.world.item.equipment.trim.TrimMaterial;
 import net.minecraft.world.item.equipment.trim.TrimMaterials;
+import net.minecraft.world.level.block.Blocks;
+import net.neoforged.fml.common.Mod;
 import net.voidkin.voidkin.Voidkin;
 import net.voidkin.voidkin.block.ModBlocks;
 import net.voidkin.voidkin.block.custom.DarkPlantCrop;
@@ -34,33 +38,125 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.ETERNAL_GOBLET_BLOOD.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.ETERNAL_GOBLET_DEITY.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.ETERNAL_GOBLET_DRAGON_BREATH.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.ETERNAL_GOBLET_WATER.get(), ModelTemplates.FLAT_ITEM);
 
         itemModels.generateTrimmableItem(ModItems.AMETHYST_HELMET.get(), ModArmorMaterials.AMETHYST_KEY, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
         itemModels.generateTrimmableItem(ModItems.AMETHYST_CHESTPLATE.get(), ModArmorMaterials.AMETHYST_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
         itemModels.generateTrimmableItem(ModItems.AMETHYST_LEGGINGS.get(), ModArmorMaterials.AMETHYST_KEY, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
         itemModels.generateTrimmableItem(ModItems.AMETHYST_BOOTS.get(), ModArmorMaterials.AMETHYST_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
 
-        //itemModels.generateFlatItem(ModItems.CHEESE_HORSE_EGG.get(), ModelTemplates.FLAT_ITEM);
-        //itemModels.generateFlatItem(ModItems.MEAT_DONKEY_EGG.get(), ModelTemplates.FLAT_ITEM);
-        //itemModels.generateFlatItem(ModItems.HOAGIE_MULE_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateTrimmableItem(ModItems.CACTUS_HELMET.get(), ModArmorMaterials.CACTUS_KEY, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
+        itemModels.generateTrimmableItem(ModItems.CACTUS_CHESTPLATE.get(), ModArmorMaterials.CACTUS_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
+        itemModels.generateTrimmableItem(ModItems.CACTUS_LEGGINGS.get(), ModArmorMaterials.CACTUS_KEY, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
+        itemModels.generateTrimmableItem(ModItems.CACTUS_BOOTS.get(), ModArmorMaterials.CACTUS_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
 
-        itemModels.generateFlatItem(ModItems.WAR_TURTLE_EGG.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.WAR_TORTOISE_EGG.get(), ModelTemplates.FLAT_ITEM);
-        //itemModels.generateFlatItem(ModItems.WAR_TORTOISE_HYBRID_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateTrimmableItem(ModItems.ABYSS_HELMET.get(), ModArmorMaterials.DARK_KEY, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
+        itemModels.generateTrimmableItem(ModItems.ABYSS_CHESTPLATE.get(), ModArmorMaterials.DARK_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
+        itemModels.generateTrimmableItem(ModItems.ABYSS_LEGGINGS.get(), ModArmorMaterials.DARK_KEY, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
+        itemModels.generateTrimmableItem(ModItems.ABYSS_BOOTS.get(), ModArmorMaterials.DARK_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
+
+        itemModels.generateTrimmableItem(ModItems.BLOOD_BOOTS.get(), ModArmorMaterials.DARK_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
+        itemModels.generateTrimmableItem(ModItems.FROSTBOOTS.get(), ArmorMaterials.DIAMOND.assetId(), ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
 
 
         itemModels.generateFlatItem(ModBlocks.VOID_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.REGROWTHAXE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BEETLEWINGS.get().asItem(), ModelTemplates.FLAT_ITEM);
         //itemModels.generateFlatItem(ModItems.DARK_SEEDS.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.DARK_STAR_FRUIT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.ETHEREAL_FLINT_AND_STEEL.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.CHAOTIC_FLINT_AND_STEEL.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.DARK_SHARD_AND_STEEL.get(), ModelTemplates.FLAT_ITEM);
 
+        itemModels.generateFlatItem(ModItems.SMILE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.RAW_DARK_SHARD.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DARK_SHARD.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.CACTUS_SPINE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BLOOD_SPINE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.ANTI_SPINE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.ARESARROW.get(), ModelTemplates.FLAT_ITEM);
 
+
+        itemModels.generateFlatItem(ModItems.QUIVER.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BIG_QUIVER.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.VOID_QUIVER.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.BACKPACK.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BIG_BACKPACK.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.BIG_SHOVEL.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.WOOD_HAMMER.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DARKNESS_HAMMER.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.CHAINSAW.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.SOUL_COIN.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.SOUL_MUD.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.STRAWBERRY.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.CANDY_CANE_SUGAR.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.FIRE_CHARM.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.CACTUS_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.CELESTIAL_TURTLE_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.EYEBALL_MONSTER_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.SKULL_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.MINI_SKULL_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.LION_THING_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.MANTA_RAY_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.WAR_TURTLE_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.WAR_TORTOISE_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.WAR_TORTOISE_ARMOR.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.OWL_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.HORNED_OWL_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.PENGUIN_EGG.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.IRON_WARTURTLE_ARMOR.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.GOLD_WARTURTLE_ARMOR.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DIAMOND_WARTURTLE_ARMOR.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.NETHERITE_WARTURTLE_ARMOR.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DARK_WARTURTLE_ARMOR.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.ALASTOR_MASHUP_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BRIGHTER_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.HUSK_LOVE_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.GRAVITY_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BAR_BRAWL_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.UPSIDE_DOWN_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.LOSIN_STREAK_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.LOSER_BABY_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.DARK_BOAT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DARK_CHEST_BOAT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BLOOD_BOAT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BLOOD_CHEST_BOAT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.VOID_BOAT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.VOID_CHEST_BOAT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.VERAWOOD_BOAT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.VERAWOOD_CHEST_BOAT.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.BLOOD_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DEITY_BLOOD_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.ENDER_BLOOD_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DARK_ESSENCE_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.VOID_LAVA_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.SHIMMER_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.SOAP_WATER_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.declareCustomModelItem(ModItems.CACTUS_BOW.get());
+        itemModels.declareCustomModelItem(ModItems.BLOOD_CACTUS_BOW.get());
+        itemModels.declareCustomModelItem(ModItems.CACTUS_SWORD.get());
+        itemModels.declareCustomModelItem(ModItems.BLOOD_CACTUS_SWORD.get());
+        itemModels.declareCustomModelItem(ModItems.ANTI_CACTUS_SWORD.get());
+        itemModels.declareCustomModelItem(ModItems.END_CACTUS_SWORD.get());
+        itemModels.declareCustomModelItem(ModItems.SCYTHE.get());
+        itemModels.declareCustomModelItem(ModItems.ARESBOW.get());
+        itemModels.declareCustomModelItem(ModItems.TURTLESHIELD.get());
 
         /*BLOCKS*/
 
         blockModels.createTrivialCube(ModBlocks.BLEEDING_DEITY_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.BLACK_SAND.get());
         blockModels.createTrivialBlock(ModBlocks.BLACK_SANDSTONE.get(), TexturedModel.CUBE_TOP_BOTTOM);
+        blockModels.createTrivialBlock(ModBlocks.CRYSTALLIZER.get(), TexturedModel.ORIENTABLE);
 
         blockModels.family(ModBlocks.DARK_STONE.get())
                 .stairs(ModBlocks.DARK_STONE_STAIRS.get())
@@ -170,6 +266,11 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createTrivialCube(ModBlocks.BPR.get());
         blockModels.createTrivialCube(ModBlocks.BPC.get());
 
+        blockModels.createTrivialCube(ModBlocks.SOUND_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.DRIPPER.get());
+        blockModels.createTrivialCube(ModBlocks.DEATH_BLOCK.get());
+
+
 
 
         blockModels.createCropBlock(ModBlocks.DARK_PLANT.get(), DarkPlantCrop.AGE, 0, 1, 2, 3, 4, 5);
@@ -177,6 +278,8 @@ public class ModModelProvider extends ModelProvider {
 
         blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.VOID_ALTAR.get(),
                 BlockModelGenerators.plainVariant(Identifier.fromNamespaceAndPath(Voidkin.MODID, "block/pedestal"))));
+        blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.VOID_LANTERN.get(),
+                BlockModelGenerators.plainVariant(Identifier.fromNamespaceAndPath(Voidkin.MODID, "block/void_lantern"))));
 
 
         blockModels.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ModBlocks.ETHEREAL_FIRE.get(),
@@ -190,10 +293,40 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createPlantWithDefaultItem(ModBlocks.CATMINT.get(), ModBlocks.POTTED_CATMINT.get(), BlockModelGenerators.PlantType.NOT_TINTED);
         blockModels.createPlantWithDefaultItem(ModBlocks.LOTUS.get(), ModBlocks.POTTED_LOTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
 
-        blockModels.createPlantWithDefaultItem(ModBlocks.ANTI_CACTUS.get(), ModBlocks.POTTED_ANTI_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
-        blockModels.createPlantWithDefaultItem(ModBlocks.DARK_CACTUS.get(), ModBlocks.POTTED_DARK_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
-        blockModels.createPlantWithDefaultItem(ModBlocks.END_CACTUS.get(), ModBlocks.POTTED_END_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
-        blockModels.createPlantWithDefaultItem(ModBlocks.BLOOD_CACTUS.get(), ModBlocks.POTTED_BLOOD_CACTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.copyModel(Blocks.CACTUS,ModBlocks.ANTI_CACTUS.get());
+
+        blockModels.createTrivialCube(ModBlocks.BLOOD_COAGULATED.get());
+        blockModels.createTrivialCube(ModBlocks.BLOOD_CONGEALED.get());
+
+        blockModels.createNonTemplateModelBlock(ModBlocks.DARK_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.BLOOD_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VOID_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VERAWOOD_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.DARK_WALL_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.BLOOD_WALL_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VOID_WALL_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VERAWOOD_WALL_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.DARK_HANGING_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.BLOOD_HANGING_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VOID_HANGING_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VERAWOOD_HANGING_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.DARK_WALL_HANGING_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.BLOOD_WALL_HANGING_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VOID_WALL_HANGING_SIGN.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.VERAWOOD_WALL_HANGING_SIGN.get());
+
+        blockModels.createTrivialCube(ModBlocks.DARK_GRASS.get());
+        blockModels.createTrivialCube(ModBlocks.DARK_DIRT.get());
+
+
+    blockModels.createNonTemplateModelBlock(ModBlocks.BLOOD_BLOCK.get());
+    blockModels.createNonTemplateModelBlock(ModBlocks.DEITY_BLOOD_BLOCK.get());
+    blockModels.createNonTemplateModelBlock(ModBlocks.ENDER_BLOOD_BLOCK.get());
+    blockModels.createNonTemplateModelBlock(ModBlocks.DARK_ESSENCE_BLOCK.get());
+    blockModels.createNonTemplateModelBlock(ModBlocks.SHIMMER_BLOCK.get());
+    blockModels.createNonTemplateModelBlock(ModBlocks.VOID_LAVA_BLOCK.get());
+    blockModels.createNonTemplateModelBlock(ModBlocks.SOAP_WATER_BLOCK.get());
+
 
     }
 

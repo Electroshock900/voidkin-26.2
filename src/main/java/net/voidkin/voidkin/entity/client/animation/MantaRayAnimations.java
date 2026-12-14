@@ -8,7 +8,7 @@ import net.minecraft.client.animation.KeyframeAnimations;
 public class MantaRayAnimations {
 
     public static final AnimationDefinition MANTA_RAY_MODEL_SWIM = AnimationDefinition.Builder.withLength(1.25f).looping()
-            .addAnimation("Main_body",
+            .addAnimation("main_body",
                     new AnimationChannel(AnimationChannel.Targets.POSITION,
                             new Keyframe(0.5f, KeyframeAnimations.posVec(0f, -7f, 0f),
                                     AnimationChannel.Interpolations.LINEAR)))

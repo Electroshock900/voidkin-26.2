@@ -25,7 +25,7 @@ public class ModTabs {
                         pOutput.accept(ModItems.FROSTBOOTS.get());
                         pOutput.accept(ModItems.CHAINSAW.get());
                         pOutput.accept(ModItems.BAR_BRAWL_MUSIC_DISC.get());
-                        pOutput.accept(ModItems.DAISIES_MUSIC_DISC.get());
+                        //pOutput.accept(ModItems.DAISIES_MUSIC_DISC.get());
                         pOutput.accept(ModItems.GRAVITY_MUSIC_DISC.get());
                         pOutput.accept(ModItems.UPSIDE_DOWN_MUSIC_DISC.get());
                         pOutput.accept(ModItems.LOSER_BABY_MUSIC_DISC.get());
@@ -333,7 +333,7 @@ public class ModTabs {
                         pOutput.accept(ModItems.BIG_SHOVEL.get());
                         //pOutput.acceptAll(ModItems.ABYSS_ARMOR.entrySet().iterator());
 
-                        pOutput.accept(ModItems.BLOOD_BUCKET.get());
+                        //pOutput.accept(ModItems.BLOOD_BUCKET.get());
                         pOutput.accept(ModItems.SHIMMER_BUCKET.get());
                         pOutput.accept(ModItems.VOID_LAVA_BUCKET.get());
                         pOutput.accept(ModBlocks.BLOOD_COAGULATED.get());

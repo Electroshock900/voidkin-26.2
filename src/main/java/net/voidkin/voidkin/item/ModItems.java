@@ -9,6 +9,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.voidkin.voidkin.block.ModBlocks;
+import net.voidkin.voidkin.datagen.ModJukeboxSongs;
 import net.voidkin.voidkin.entity.ModEntities;
 import net.voidkin.voidkin.fluid.ModFluids;
 import net.voidkin.voidkin.item.armor.*;
@@ -17,7 +18,6 @@ import net.voidkin.voidkin.item.projectiles.Anti_Cactus_Spine_Item;
 import net.voidkin.voidkin.item.projectiles.AresArrowItem;
 import net.voidkin.voidkin.item.projectiles.Blood_Spine_Item;
 import net.voidkin.voidkin.item.projectiles.Cactus_Spine_Item;
-import net.voidkin.voidkin.sounds.ModSounds;
 import net.minecraft.world.item.*;
 
 import net.voidkin.voidkin.util.ModArmorMaterials;
@@ -235,23 +235,24 @@ public class ModItems {
 
 //MusicDiscs
     public static final DeferredItem<Item> BAR_BRAWL_MUSIC_DISC = ITEMS.registerItem("bar_brawl_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.BAR_BRAWL_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.BAR_BRAWL_KEY)));
     public static final DeferredItem<Item> GRAVITY_MUSIC_DISC = ITEMS.registerItem("gravity_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.GRAVITY_KEY)));
-    public static final DeferredItem<Item> DAISIES_MUSIC_DISC = ITEMS.registerItem("daisies_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.DAISIES_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.GRAVITY_KEY)));
+    /*public static final DeferredItem<Item> DAISIES_MUSIC_DISC = ITEMS.registerItem("daisies_music_disc",
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.DAISIES_KEY)));
+    */
     public static final DeferredItem<Item> UPSIDE_DOWN_MUSIC_DISC = ITEMS.registerItem("upside_down_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.UPSIDE_DOWN_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.UPSIDE_DOWN_KEY)));
     public static final DeferredItem<Item> ALASTOR_MASHUP_MUSIC_DISC = ITEMS.registerItem("alastor_mashup_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.ALASTOR_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.ALASTOR_KEY)));
     public static final DeferredItem<Item> LOSER_BABY_MUSIC_DISC = ITEMS.registerItem("loser_baby_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.LOSER_BABY_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.LOSER_BABY_KEY)));
     public static final DeferredItem<Item> LOSIN_STREAK_MUSIC_DISC = ITEMS.registerItem("losin_streak_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.LOSIN_STREAK_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.LOSIN_STREAK_KEY)));
     public static final DeferredItem<Item> HUSK_LOVE_MUSIC_DISC = ITEMS.registerItem("husk_love_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.HUSK_LOVE_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.HUSK_LOVE_KEY)));
     public static final DeferredItem<Item> BRIGHTER_MUSIC_DISC = ITEMS.registerItem("brighter_music_disc",
-            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModSounds.BRIGHTER_KEY)));
+            properties -> new Item(properties.stacksTo(1).jukeboxPlayable(ModJukeboxSongs.BRIGHTER_KEY)));
 
 //Signs
     public static final DeferredItem<Item> DARK_SIGN = ITEMS.registerItem("dark_sign",

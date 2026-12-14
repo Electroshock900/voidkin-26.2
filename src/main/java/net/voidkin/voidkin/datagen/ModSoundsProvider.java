@@ -23,7 +23,7 @@ public class ModSoundsProvider extends SoundDefinitionsProvider {
         add(ModSounds.ALASTOR.get(), definition().subtitle("sounds.voidkin.alastor_mashup").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "alastor_mashup")).stream()));
         add(ModSounds.BAR_BRAWL.get(), definition().subtitle("sounds.voidkin.bar_brawl").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "bar_brawl")).stream()));
         add(ModSounds.BRIGHTER.get(), definition().subtitle("sounds.voidkin.brighter").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "brighter")).stream()));
-        add(ModSounds.DAISIES.get(), definition().subtitle("sounds.voidkin.daises").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "daises")).stream()));
+        //add(ModSounds.DAISIES.get(), definition().subtitle("sounds.voidkin.daisies").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "daisies")).stream()));
         add(ModSounds.GRAVITY.get(), definition().subtitle("sounds.voidkin.gravity").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "gravity")).stream()));
         add(ModSounds.HUSK_LOVE.get(), definition().subtitle("sounds.voidkin.husk_love").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "love_in_a_bottle")).stream()));
         add(ModSounds.LOSER_BABY.get(), definition().subtitle("sounds.voidkin.loser_baby").with(sound(Identifier.fromNamespaceAndPath(Voidkin.MODID, "loser_baby")).stream()));

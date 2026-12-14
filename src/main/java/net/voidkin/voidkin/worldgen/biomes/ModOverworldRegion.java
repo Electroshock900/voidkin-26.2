@@ -23,7 +23,7 @@ public class ModOverworldRegion extends Region {
         this.addBiome(mapper, ParameterUtils.Temperature.NEUTRAL,
                 ParameterUtils.Humidity.NEUTRAL, ParameterUtils.Continentalness.INLAND,
                 ParameterUtils.Erosion.EROSION_0, ParameterUtils.Weirdness.FULL_RANGE,
-                ParameterUtils.Depth.SURFACE,-0.3F,ModBiomes.BLOOD_BIOME);
+                ParameterUtils.Depth.SURFACE,-0.3F, ModBiomes.BLOOD_BIOME);
         this.addBiome(mapper,ParameterUtils.Temperature.WARM,
                 ParameterUtils.Humidity.HUMID, ParameterUtils.Continentalness.DEEP_OCEAN,
                 ParameterUtils.Erosion.EROSION_0, ParameterUtils.Weirdness.FULL_RANGE,

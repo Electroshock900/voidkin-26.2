@@ -56,8 +56,8 @@ public class ModFluids {
 
 
     public static final BaseFlowingFluid.Properties SOAP_WATER_FLUID_PROPERTIES = new BaseFlowingFluid.Properties(
-            ModFluidTypes.SOAP_WATER_FLUID_TYPE2, SOURCE_SOAP_WATER, FLOWING_SOAP_WATER)
-            .slopeFindDistance(2).levelDecreasePerBlock(2).block(ModBlocks.SOAP_WATER_BLOCK)
+            ModFluidTypes.SOAP_WATER_FLUID_TYPE, SOURCE_SOAP_WATER, FLOWING_SOAP_WATER)
+            .slopeFindDistance(2).levelDecreasePerBlock(1).block(ModBlocks.SOAP_WATER_BLOCK)
             .bucket(ModItems.SOAP_WATER_BUCKET);
 
     public static final BaseFlowingFluid.Properties ENDER_FLUID_PROPERTIES = new BaseFlowingFluid.Properties(

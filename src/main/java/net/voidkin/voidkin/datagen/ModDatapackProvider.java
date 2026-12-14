@@ -6,6 +6,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.DatapackBuiltinEntriesProvider;
+import net.voidkin.voidkin.Voidkin;
 import net.voidkin.voidkin.datagen.villager.ModVillagerTrades;
 import net.voidkin.voidkin.enchantments.ModEnchantments;
 import net.voidkin.voidkin.worldgen.dimension.ModDimensions;
@@ -24,28 +25,11 @@ public class ModDatapackProvider extends DatapackBuiltinEntriesProvider {
             //.add(Registries.DIMENSION_TYPE, ModDimensions::bootstrapType)
             //.add(Registries.LEVEL_STEM, ModDimensions::bootstrapStem);
 
-
-    /*public ModDatapackProvider(PackOutput output, CompletableFuture<RegistrySetBuilder.PatchedRegistries> registries, Set<String> modIds) {
-        super(output, registries, modIds);
-    }*/
-
-    public ModDatapackProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries, RegistrySetBuilder registryBuilder, Set<String> modIds) {
-        //super(output, registries, registryBuilder, modIds);
-        super(output, registries, BUILDER, Set.of("minecraft", "voidkin"));
-    }
     public ModDatapackProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
         //super(output, registries, registryBuilder, modIds);
-        super(output, registries, BUILDER, Set.of("minecraft", "voidkin"));
+        super(output, registries, BUILDER, Set.of(Voidkin.MOD_ID));
     }
 
-    public static void addProviders(boolean isServer, DataGenerator generator, PackOutput output, CompletableFuture<HolderLookup.Provider> provider){
-        generator.addProvider(isServer, new ModDatapackProvider(output, provider));
-        //generator.addProvider(isServer, new DamageTypeTagGenerator(output, provider.thenApply(r -> append(r, BUILDER)), helper));
-    }
-
-    /*private static HolderLookup.Provider append(HolderLookup.Provider original, RegistrySetBuilder builder) {
-        return builder.buildPatch(RegistryAccess.fromRegistryOfRegistries(BuiltInRegistries.REGISTRY), original);
-    }*/
 
 
 }

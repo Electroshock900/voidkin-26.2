@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/door_bottom_right_open",
-  "render_type": "minecraft:cutout",
-  "textures": {
-    "bottom": "voidkin:block/void_door_bottom",
-    "top": "voidkin:block/void_door_top"
-  }
-}

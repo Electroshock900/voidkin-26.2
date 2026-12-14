@@ -2,10 +2,13 @@ package net.voidkin.voidkin;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.object.boat.BoatModel;
+import net.minecraft.client.renderer.block.FluidModel;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.client.renderer.blockentity.StandingSignRenderer;
 import net.minecraft.client.renderer.entity.BoatRenderer;
 import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.resources.Identifier;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -22,6 +25,7 @@ import net.voidkin.voidkin.entity.ModEntities;
 import net.voidkin.voidkin.entity.ModModelLayers;
 import net.voidkin.voidkin.entity.client.model.*;
 import net.voidkin.voidkin.entity.client.render.*;
+import net.voidkin.voidkin.fluid.ModFluids;
 import net.voidkin.voidkin.item.ModItems;
 import net.voidkin.voidkin.item.component.ItemBoundContainer;
 import net.voidkin.voidkin.item.component.QuiverContent;
@@ -92,17 +96,14 @@ public class VoidkinClient {
 
     @SubscribeEvent
     public static void registerLayer(EntityRenderersEvent.RegisterLayerDefinitions event){
-        event.registerLayerDefinition(ModModelLayers.CACTUS_BUDDY_LAYER, Cactus_Buddy_Model::createBodyLayer);
+        event.registerLayerDefinition(Cactus_Buddy_Model.LAYER_LOCATION, Cactus_Buddy_Model::createBodyLayer);
         event.registerLayerDefinition(ModModelLayers.CELESTIAL_TURTLE_LAYER, CelestialTurtleModel::createBodyLayer);
-
         event.registerLayerDefinition(ModModelLayers.SKULL_LAYER, Skull_Entity_Model::createBodyLayer);
         event.registerLayerDefinition(ModModelLayers.LION_THING_LAYER, Lion_Thing_Model::createBodyLayer);
         event.registerLayerDefinition(ModModelLayers.MINI_SKULL_LAYER, Mini_Skull_Entity_Model::createBodyLayer);
         event.registerLayerDefinition(ModModelLayers.EYEBALL_LAYER, Eyeball_Monster_Model::createBodyLayer);
-
         //event.registerLayerDefinition(Thrown_Chakram_Model.LAYER_LOCATION, Thrown_Chakram_Model::createBodyLayer);
-
-        event.registerLayerDefinition(ModModelLayers.MANTA_RAY_LAYER, Manta_Ray_Model::createBodyLayer);
+        event.registerLayerDefinition(Manta_Ray_Model.LAYER_LOCATION, Manta_Ray_Model::createBodyLayer);
         event.registerLayerDefinition(Owl_Model.LAYER_LOCATION, Owl_Model::createBodyLayer);
         event.registerLayerDefinition(HornedOwlModel.LAYER_LOCATION, HornedOwlModel::createBodyLayer);
         event.registerLayerDefinition(Penguin_Model.LAYER_LOCATION, Penguin_Model::createBodyLayer);
@@ -213,5 +214,30 @@ public class VoidkinClient {
             //IN HERE: WE ARE ON CLIENT!
 
         }
+    }
+
+    @SubscribeEvent
+    public static void registerFluidModelsEvent(RegisterFluidModelsEvent event) {
+        FluidModel.Unbaked customWaterModel = new FluidModel.Unbaked(
+                new Material(Identifier.withDefaultNamespace("block/water_still")),
+                new Material(Identifier.withDefaultNamespace("block/water_flow")),
+                new Material(Identifier.withDefaultNamespace("block/water_overlay")),
+                state -> 0xA1eb1734);
+
+        event.register(customWaterModel, ModFluids.SOURCE_ENDER_BLOOD.get());
+        event.register(customWaterModel, ModFluids.FLOWING_ENDER_BLOOD.get());
+        event.register(customWaterModel, ModFluids.SOURCE_BLOOD.get());
+        event.register(customWaterModel, ModFluids.FLOWING_BLOOD.get());
+        event.register(customWaterModel, ModFluids.SOURCE_DEITY_BLOOD.get());
+        event.register(customWaterModel, ModFluids.FLOWING_DEITY_BLOOD.get());
+        event.register(customWaterModel, ModFluids.SOURCE_VOID_LAVA.get());
+        event.register(customWaterModel, ModFluids.FLOWING_VOID_LAVA.get());
+        event.register(customWaterModel, ModFluids.SOURCE_DARK_ESSENCE.get());
+        event.register(customWaterModel, ModFluids.FLOWING_DARK_ESSENCE.get());
+        event.register(customWaterModel, ModFluids.SOURCE_SHIMMER.get());
+        event.register(customWaterModel, ModFluids.FLOWING_SHIMMER.get());
+        event.register(customWaterModel, ModFluids.SOURCE_SOAP_WATER.get());
+        event.register(customWaterModel, ModFluids.FLOWING_SOAP_WATER.get());
+
     }
 }

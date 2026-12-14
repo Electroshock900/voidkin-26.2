@@ -25,7 +25,6 @@ import java.util.concurrent.CompletableFuture;
 
 public class ModRecipeProvider extends RecipeProvider {
 
-    private static final List<ItemLike> DARK_SHARD_SMELTABLES = List.of(ModBlocks.DARK_SHARD_ORE.get(),ModBlocks.DEEPSLATE_DARK_SHARD_ORE.get(),ModBlocks.NETHER_DARK_SHARD_ORE.get());
 
     protected ModRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
         super(registries, output);
@@ -33,6 +32,10 @@ public class ModRecipeProvider extends RecipeProvider {
 
     @Override
     protected void buildRecipes() {
+
+        List<ItemLike> DARK_SHARD_SMELTABLES = List.of(ModBlocks.DARK_SHARD_ORE.get(),ModBlocks.DEEPSLATE_DARK_SHARD_ORE.get(),ModBlocks.NETHER_DARK_SHARD_ORE.get());
+
+
         stairBuilder(ModBlocks.DARK_STONE_STAIRS.get(),Ingredient.of(ModBlocks.DARK_STONE))
                 .unlockedBy(getHasName(ModBlocks.DARK_STONE.get()),has(ModBlocks.DARK_STONE.get()))
                 .group("dark_stone").save(output);
@@ -89,19 +92,6 @@ public class ModRecipeProvider extends RecipeProvider {
         planksFromLog(ModBlocks.BLOOD_PLANKS, ModTags.Items.BLOOD_LOGS, 4);
         planksFromLog(ModBlocks.VOID_PLANKS, ModTags.Items.VOID_LOGS, 4);
         planksFromLog(ModBlocks.VERAWOOD_PLANKS, ModTags.Items.VERAWOOD_LOGS, 4);
-
-        shapeless(RecipeCategory.BUILDING_BLOCKS,ModBlocks.BLOOD_PLANKS,4)
-                .requires(ModBlocks.BLOOD_LOG)
-                .unlockedBy(getHasName(ModBlocks.BLOOD_LOG.asItem()), has(ModBlocks.BLOOD_PLANKS.asItem()))
-                .save(output);
-        shapeless(RecipeCategory.BUILDING_BLOCKS,ModBlocks.VOID_PLANKS,4)
-                .requires(ModBlocks.VOID_LOG)
-                .unlockedBy(getHasName(ModBlocks.VOID_LOG.asItem()), has(ModBlocks.VOID_PLANKS.asItem()))
-                .save(output);
-        shapeless(RecipeCategory.BUILDING_BLOCKS,ModBlocks.VERAWOOD_PLANKS,4)
-                .requires(ModBlocks.VERAWOOD_LOG)
-                .unlockedBy(getHasName(ModBlocks.VERAWOOD_LOG.asItem()), has(ModBlocks.VERAWOOD_PLANKS.asItem()))
-                .save(output);
 
 
         shapeless(RecipeCategory.REDSTONE, ModBlocks.DARK_BUTTON.get())
@@ -346,11 +336,29 @@ public class ModRecipeProvider extends RecipeProvider {
 
     @Override
     protected <T extends AbstractCookingRecipe> void oreCooking(AbstractCookingRecipe.Factory<T> factory, List<ItemLike> smeltables,
-                                                                RecipeCategory craftingCategory, CookingBookCategory cookingCategory, ItemLike result,
-                                                                float experience, int cookingTime, String group, String fromDesc) {
-        for(ItemLike itemlike : smeltables) {
-            SimpleCookingRecipeBuilder.generic(Ingredient.of(itemlike), craftingCategory, cookingCategory, result, experience, cookingTime, factory).group(group).unlockedBy(getHasName(itemlike), has(itemlike))
-                    .save(output, Voidkin.MODID + ":" + getItemName(result) + fromDesc + "_" + getItemName(itemlike));
+                                                                RecipeCategory craftingCategory, CookingBookCategory cookingCategory,
+                                                                ItemLike result, float experience, int cookingTime, String group, String fromDesc) {
+        for (ItemLike item : smeltables) {
+            SimpleCookingRecipeBuilder.generic(Ingredient.of(item), craftingCategory, cookingCategory, result, experience, cookingTime, factory)
+                    .group(group)
+                    .unlockedBy(getHasName(item), this.has(item))
+                    .save(this.output, Voidkin.MOD_ID + ":" + getItemName(result) + fromDesc + "_" + getItemName(item));
+        }
+    }
+
+    public static class Runner extends RecipeProvider.Runner {
+        public Runner(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> registries) {
+            super(packOutput, registries);
+        }
+
+        @Override
+        protected RecipeProvider createRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
+            return new ModRecipeProvider(registries, output);
+        }
+
+        @Override
+        public String getName() {
+            return "MCCourse Recipes";
         }
     }
 

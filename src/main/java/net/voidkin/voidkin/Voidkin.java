@@ -1,6 +1,7 @@
 package net.voidkin.voidkin;
 
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.level.block.FlowerPotBlock;
 import net.voidkin.voidkin.block.ModBlockEntities;
 import net.voidkin.voidkin.block.ModBlocks;
 import net.voidkin.voidkin.datagen.ModDataComponents;
@@ -145,12 +146,26 @@ public class Voidkin {
         LOGGER.info("{}{}", Config.MAGIC_NUMBER_INTRODUCTION.get(), Config.MAGIC_NUMBER.getAsInt());
 
         Config.ITEM_STRINGS.get().forEach((item) -> LOGGER.info("ITEM >> {}", item));
+        event.enqueueWork(()->{
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.CATMINT.getId(), ModBlocks.POTTED_CATMINT);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.VOID_ROSE.getId(), ModBlocks.POTTED_VOID_ROSE);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.ANTI_CACTUS.getId(), ModBlocks.POTTED_ANTI_CACTUS);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.BLOOD_CACTUS.getId(), ModBlocks.POTTED_BLOOD_CACTUS);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.DARK_CACTUS.getId(), ModBlocks.POTTED_DARK_CACTUS);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.END_CACTUS.getId(), ModBlocks.POTTED_END_CACTUS);
+
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.DARK_SAPLING.getId(), ModBlocks.POTTED_DARK_SAPLING);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.VOID_SAPLING.getId(), ModBlocks.POTTED_VOID_SAPLING);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.BLOOD_SAPLING.getId(), ModBlocks.POTTED_BLOOD_SAPLING);
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.VERAWOOD_SAPLING.getId(), ModBlocks.POTTED_VERAWOOD_SAPLING);
+
+        });
     }
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(EXAMPLE_BLOCK_ITEM);
+            //event.accept(EXAMPLE_BLOCK_ITEM);
         }
         if (event.getTabKey() == CreativeModeTabs.SPAWN_EGGS){
             event.accept(ModItems.CACTUS_EGG.get());

@@ -24,7 +24,7 @@ public class Manta_Ray_Model extends EntityModel<MantaRayRenderState> {
 
 	public Manta_Ray_Model(ModelPart root) {
         super(root);
-		this.Manta_Ray = root.getChild("manta_Ray");
+		this.Manta_Ray = root.getChild("manta_ray");
 		this.Body = Manta_Ray.getChild("main_body").getChild("bone2");
         this.idleAnimation = MantaRayAnimations.MANTA_RAY_MODEL_SWIM.bake(root);
         this.walkAnimation = MantaRayAnimations.MANTA_RAY_MODEL_SWIM.bake(root);
@@ -35,7 +35,7 @@ public class Manta_Ray_Model extends EntityModel<MantaRayRenderState> {
 		MeshDefinition meshdefinition = new MeshDefinition();
 		PartDefinition partdefinition = meshdefinition.getRoot();
 
-		PartDefinition Manta_Ray = partdefinition.addOrReplaceChild("manta_Ray", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 18.0F, 0.0F, 0.0F, 3.1416F, 0.0F));
+		PartDefinition Manta_Ray = partdefinition.addOrReplaceChild("manta_ray", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 18.0F, 0.0F, 0.0F, 3.1416F, 0.0F));
 
 		PartDefinition Main_body = Manta_Ray.addOrReplaceChild("main_body", CubeListBuilder.create(), PartPose.offset(0.0F, 0.0F, 0.0F));
 

@@ -31,31 +31,15 @@ public class ModSounds {
     public static final Supplier<SoundEvent> CHAINSAW_CUT = registerSoundEvents("chainsaw_cut");
 
     public static final DeferredHolder<SoundEvent, SoundEvent> BAR_BRAWL = registerSong("bar_brawl");
-    public static final ResourceKey<JukeboxSong> BAR_BRAWL_KEY = createSong("bar_brawl");
-
     public static final DeferredHolder<SoundEvent, SoundEvent> GRAVITY = registerSong("gravity");
-    public static final ResourceKey<JukeboxSong> GRAVITY_KEY = createSong("gravity");
-
-    public static final DeferredHolder<SoundEvent, SoundEvent> DAISIES = registerSong("daisies");
-    public static final ResourceKey<JukeboxSong> DAISIES_KEY = createSong( "daisies");
-
+    //public static final DeferredHolder<SoundEvent, SoundEvent> DAISIES = registerSong("daisies");
     public static final DeferredHolder<SoundEvent, SoundEvent> UPSIDE_DOWN = registerSong("upside_down");
-    public static final ResourceKey<JukeboxSong> UPSIDE_DOWN_KEY = createSong("upside_down");
-
     public static final DeferredHolder<SoundEvent, SoundEvent> LOSER_BABY = registerSong("loser_baby");
-    public static final ResourceKey<JukeboxSong> LOSER_BABY_KEY = createSong("loser_baby");
-
     public static final DeferredHolder<SoundEvent, SoundEvent> LOSIN_STREAK = registerSong("losin_streak");
-    public static final ResourceKey<JukeboxSong> LOSIN_STREAK_KEY = createSong("losin_streak");
-
     public static final DeferredHolder<SoundEvent, SoundEvent> HUSK_LOVE = registerSong("love_in_a_bottle");
-    public static final ResourceKey<JukeboxSong> HUSK_LOVE_KEY = createSong( "love_in_a_bottle");
-
     public static final DeferredHolder<SoundEvent, SoundEvent> ALASTOR = registerSong("alastor_mashup");
-    public static final ResourceKey<JukeboxSong> ALASTOR_KEY = createSong("alastor_mashup");
-
     public static final DeferredHolder<SoundEvent, SoundEvent> BRIGHTER = registerSong("brighter");
-    public static final ResourceKey<JukeboxSong> BRIGHTER_KEY = createSong("brighter");
+
 
     public static final DeferredSoundType SOUND_BLOCK_SOUNDS = new DeferredSoundType(1f, 1f,
             ModSounds.SOUND_BLOCK_BREAK, ModSounds.SOUND_BLOCK_STEP, ModSounds.SOUND_BLOCK_PLACE,
@@ -63,17 +47,18 @@ public class ModSounds {
 
 
 
-    private static ResourceKey<JukeboxSong> createSong(String name){
-        return ResourceKey.create(Registries.JUKEBOX_SONG, Identifier.fromNamespaceAndPath(Voidkin.MODID, name));
+
+    private static DeferredHolder<SoundEvent, SoundEvent> registerSong(String name) {
+        Identifier id = Identifier.fromNamespaceAndPath(Voidkin.MOD_ID, name);
+        return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(id));
     }
 
     private static Supplier<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Voidkin.MODID, name)));
     }
-    private static DeferredHolder<SoundEvent, SoundEvent> registerSong(String name) {
-        return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Voidkin.MODID, name)));
-    }
+
     public static void register(IEventBus eventBus){SOUND_EVENTS.register(eventBus);}
+
     private static Holder.Reference<SoundEvent> registerForHolder(String pName) {
         return registerForHolder(Identifier.withDefaultNamespace(pName));
     }
