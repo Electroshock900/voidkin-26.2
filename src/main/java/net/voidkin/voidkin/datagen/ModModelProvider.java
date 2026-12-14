@@ -32,6 +32,9 @@ public class ModModelProvider extends ModelProvider {
 
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels){
+        getKnownBlocks();
+        getKnownItems();
+
         itemModels.generateFlatItem(ModItems.BOLT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.ETERNAL_GOBLET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.ETERNAL_GOBLET_ABYSS.get(), ModelTemplates.FLAT_ITEM);
@@ -293,7 +296,7 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createPlantWithDefaultItem(ModBlocks.CATMINT.get(), ModBlocks.POTTED_CATMINT.get(), BlockModelGenerators.PlantType.NOT_TINTED);
         blockModels.createPlantWithDefaultItem(ModBlocks.LOTUS.get(), ModBlocks.POTTED_LOTUS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
 
-        blockModels.copyModel(Blocks.CACTUS,ModBlocks.ANTI_CACTUS.get());
+
 
         blockModels.createTrivialCube(ModBlocks.BLOOD_COAGULATED.get());
         blockModels.createTrivialCube(ModBlocks.BLOOD_CONGEALED.get());
